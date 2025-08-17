@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p>Finding the sum of numbers</p>
+    <p id="result"></p>
+    <script>
+        function findSum() {
+            var i;
+            var sum = 0;
+            for (i = 0; i < arguments.length; i++) {
+                if (arguments[i] > sum) {
+                    sum = arguments[i];
+                }
+            }
+            return sum;
+        }
+        document.getElementById("result").innerHTML = findSum(2 + 6); 
+    </script>
+</body>
+
+</html>
